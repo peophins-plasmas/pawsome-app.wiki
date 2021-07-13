@@ -5,12 +5,12 @@ https://www.npmjs.com/package/@react-native-community/datetimepicker
 * value is the initial value shown, which is set to the date through selDate state
 * On change function:
 
-> const onChange = (event, value) => {
-> >  setDueDate(value.toDateString());
-> >     const time = value.toLocaleTimeString();
-> >     setEntityDueTime(time);
-> >     setSelDate(value);
->   };
+` const onChange = (event, value) => {`
+ `setDueDate(value.toDateString());`
+    `const time = value.toLocaleTimeString();`
+    `setEntityDueTime(time);`
+    `setSelDate(value);`
+  `};`
 
    *  value is a timestamp; toDateString ensures correct formatting for sorting and querying Firebase
 *  selDate is a timestamp; dueDate is a date string; entityDueTime is a timestring.
