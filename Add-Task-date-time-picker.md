@@ -6,10 +6,10 @@ https://www.npmjs.com/package/@react-native-community/datetimepicker
 * On change function:
 
 > const onChange = (event, value) => {
->>   setDueDate(value.toDateString());
->>     const time = value.toLocaleTimeString();
->>     setEntityDueTime(time);
->>     setSelDate(value);
+>   setDu> eDate(value.toDateString());
+> >     const time = value.toLocaleTimeString();
+> >     setEntityDueTime(time);
+> >     setSelDate(value);
 >   };
 
    *  value is a timestamp; toDateString ensures correct formatting for sorting and querying Firebase
