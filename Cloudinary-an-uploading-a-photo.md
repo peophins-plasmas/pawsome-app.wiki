@@ -1,0 +1,1 @@
+[Article on connecting Cloudinary and Expo Image Picker](https://dev.to/joypalumbo/uploading-images-to-cloudinary-in-react-native-using-cloudinary-s-api-37mo)
