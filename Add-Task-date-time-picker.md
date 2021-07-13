@@ -6,7 +6,7 @@ https://www.npmjs.com/package/@react-native-community/datetimepicker
 * On change function:
 
 > const onChange = (event, value) => {
->   setDu> eDate(value.toDateString());
+> >  setDueDate(value.toDateString());
 > >     const time = value.toLocaleTimeString();
 > >     setEntityDueTime(time);
 > >     setSelDate(value);
