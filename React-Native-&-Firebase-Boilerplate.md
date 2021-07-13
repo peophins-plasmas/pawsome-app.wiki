@@ -1,0 +1,1 @@
+[Boilerplate](https://github.com/instamobile/react-native-firebase)
