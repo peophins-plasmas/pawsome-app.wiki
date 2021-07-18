@@ -1,3 +1,5 @@
+## Docs & Installations 
+
 Formik Documentation (includes Yup): https://formik.org/ 
 
 Formik is a small library that works well with React and React Native that tackles three common issues with forms:
@@ -12,7 +14,7 @@ npm i formik
 npm i yup
 
 
-## FORMIK FORM SETUP
+## Form Setup
 The <Formik> tag takes in a few key parameters:
 <Formik
  initialValues={}
