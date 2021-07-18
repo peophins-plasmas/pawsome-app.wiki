@@ -1,1 +1,1 @@
-Welcome to the rn-boilerplate wiki!
+Welcome to the Pawsome wiki!
