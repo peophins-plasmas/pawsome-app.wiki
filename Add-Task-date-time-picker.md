@@ -13,5 +13,7 @@ https://www.npmjs.com/package/@react-native-community/datetimepicker
   `};`
 
    *  value is a timestamp; toDateString ensures correct formatting for sorting and querying Firebase
-*  selDate is a timestamp; dueDate is a date string; entityDueTime is a timestring.
+*  selDate is a timestamp, stands for selected date from calendar
+* dueDate is a date string, for displaying day tasks are due
+*  entityDueTime is a timestring, hours:min:second, for displaying time task is due
 
