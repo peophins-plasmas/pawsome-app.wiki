@@ -5,5 +5,6 @@
 * Stores base 64 images in cloudinary
 * Fetches image url and updates the corresponding collection item's image url on firestore
 
+
 [Article on connecting Cloudinary and Expo Image Picker]([Article on connecting Cloudinary and Expo Image Picker](https://dev.to/joypalumbo/uploading-images-to-cloudinary-in-react-native-using-cloudinary-s-api-37mo))
  
