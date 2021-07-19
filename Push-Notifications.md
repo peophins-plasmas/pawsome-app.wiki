@@ -13,8 +13,9 @@ Be sure to import the following:
 
 ## Register for Push Notifications
 Notifications can only be sent to physical devices so first check if app is being accessed from a device with `Constants.isDevice`. This means we cannot test on a simulator. We check notification permissions. If permission is not granted, we request permission. If permission is still not granted, an alert is sent that a push token could not be obtained. When permission is granted, the token is obtained. In order to store this, create token state and set state to token and/or update the user with a token field on the database. See code below:
-    `if (Constants.isDevice) {
-const registerForPushNotificationsAsync = async () => {
+
+`const registerForPushNotificationsAsync = async () => {
+    if (Constants.isDevice) {
       const {
         status: existingStatus,
       } = await Notifications.getPermissionsAsync();
