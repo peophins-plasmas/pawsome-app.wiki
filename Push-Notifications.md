@@ -38,3 +38,21 @@ Notifications can only be sent to physical devices so first check if app is bein
       alert("Must use physical device for Push Notifications");
     }
   };`
+
+Call the function in a useEffect(). In here, update the user's token field on the database. In this case, the variable is set as a string on Firestore so the token must be set as a string when updating the user's token field.
+
+`useEffect(() => {
+    registerForPushNotificationsAsync()
+      .then((token) => {
+        if (user) {
+          usersRef
+            .doc(user.id)
+            .update({ pushToken: `${pushToken}` })
+            .then(() => {
+              console.log(`Updated ${user.firstName} with push token.`);
+            });
+        }
+      })
+      .catch((err) => console.log(err));
+  }, []);
+  console.log("push token outside of useEffect", pushToken);`
