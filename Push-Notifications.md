@@ -56,3 +56,6 @@ Call the function in a useEffect(). In here, update the user's token field on th
       .catch((err) => console.log(err));
   }, []);
   console.log("push token outside of useEffect", pushToken);`
+
+##Testing Notifications
+Expo has a [notifications testing tool](https://expo.io/notifications). An expo push token is required to test notifications to a specific device.
